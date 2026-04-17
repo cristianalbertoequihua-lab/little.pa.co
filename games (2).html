@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Juan Games 🎮</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #0f172a;
+      color: white;
+      text-align: center;
+    }
+
+    h1 {
+      margin-top: 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      padding: 20px;
+    }
+
+    button {
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background: #2563eb;
+      color: white;
+    }
+
+    button:hover {
+      background: #1d4ed8;
+    }
+
+    iframe {
+      width: 90%;
+      height: 500px;
+      border-radius: 10px;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>🎮 Juan Games - 30 Juegos</h1>
+<p>Haz click en un juego 😎</p>
+
+<button onclick="randomGame()">🎲 Random Game</button>
+
+<div id="game"></div>
+
+<div class="grid">
+
+<button onclick="play(0)">2048</button>
+<button onclick="play(1)">Snake</button>
+<button onclick="play(2)">Tetris</button>
+<button onclick="play(3)">Flappy Bird</button>
+<button onclick="play(4)">Dino Run</button>
+<button onclick="play(5)">Pacman</button>
+<button onclick="play(6)">Chess</button>
+<button onclick="play(7)">Minesweeper</button>
+<button onclick="play(8)">Breakout</button>
+<button onclick="play(9)">Sudoku</button>
+
+<button onclick="play(10)">Basketball</button>
+<button onclick="play(11)">Drift Game</button>
+<button onclick="play(12)">Racing Game</button>
+<button onclick="play(13)">Shooter</button>
+<button onclick="play(14)">Platformer</button>
+<button onclick="play(15)">Geometry Dash Style</button>
+<button onclick="play(16)">Tower Defense</button>
+<button onclick="play(17)">Puzzle Game</button>
+<button onclick="play(18)">Stickman Fight</button>
+<button onclick="play(19)">Adventure Game</button>
+
+<button onclick="play(20)">Mini Golf</button>
+<button onclick="play(21)">Soccer</button>
+<button onclick="play(22)">Car Game</button>
+<button onclick="play(23)">Typing Game</button>
+<button onclick="play(24)">Memory Game</button>
+<button onclick="play(25)">Clicker Game</button>
+<button onclick="play(26)">Tank Game</button>
+<button onclick="play(27)">Runner Game</button>
+<button onclick="play(28)">Avoid Obstacles</button>
+<button onclick="play(29)">Final Boss Game</button>
+
+</div>
+
+<script>
+let games = [
+  "https://play2048.co/",
+  "https://playsnake.org/",
+  "https://tetris.com/play-tetris",
+  "https://flappybird.io/",
+  "https://chromedino.com/",
+  "https://www.google.com/fbx?fbx=pacman",
+  "https://www.chess.com/play/computer",
+  "https://minesweeper.online/",
+  "https://www.google.com/fbx?fbx=breakout",
+  "https://sudoku.com/",
+
+  "https://example.com/basketball",
+  "https://example.com/drift",
+  "https://example.com/racing",
+  "https://example.com/shooter",
+  "https://example.com/platformer",
+  "https://example.com/geometry",
+  "https://example.com/tower",
+  "https://example.com/puzzle",
+  "https://example.com/stickman",
+  "https://example.com/adventure",
+
+  "https://example.com/minigolf",
+  "https://example.com/soccer",
+  "https://example.com/car",
+  "https://example.com/typing",
+  "https://example.com/memory",
+  "https://example.com/clicker",
+  "https://example.com/tank",
+  "https://example.com/runner",
+  "https://example.com/avoid",
+  "https://example.com/boss"
+];
+
+function play(i){
+  document.getElementById("game").innerHTML =
+    `<iframe src="${games[i]}"></iframe>`;
+}
+
+function randomGame(){
+  let r = Math.floor(Math.random() * games.length);
+  play(r);
+}
+</script>
+
+</body>
+</html>
